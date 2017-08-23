@@ -15,7 +15,7 @@ Chatbot은 메신저에서 일상 언어로 대화할수 있는 채팅로봇으�
 
 
 # 사용 언어
-Python
+Python, C++
 
 
 # 주요 feature에 대한 시나리오
