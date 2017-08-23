@@ -31,8 +31,6 @@ decoder영역에서는 hidden code값과 start tag를 받아 가장 적합한 �
 
 ![7](https://user-images.githubusercontent.com/29457193/29596237-3a8e2e00-87f7-11e7-82c5-48894deb86b8.PNG)
 
-실제 텐서플로우 github에 오픈되어 있는 chatbot 구조
-
 
 
 
