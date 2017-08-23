@@ -20,3 +20,20 @@ Python
 
 # 주요 feature에 대한 시나리오
 ![noname01](https://user-images.githubusercontent.com/29457193/29596177-f9399250-87f6-11e7-9886-b89bb38bffeb.png)
+
+# 폴더 구조
+![5](https://user-images.githubusercontent.com/29457193/29596235-3a5c48c2-87f7-11e7-8b87-f4926e930d5c.PNG)
+![6](https://user-images.githubusercontent.com/29457193/29596236-3a80b20c-87f7-11e7-8891-ed46ecef23ad.PNG)
+![7](https://user-images.githubusercontent.com/29457193/29596237-3a8e2e00-87f7-11e7-82c5-48894deb86b8.PNG)
+![8](https://user-images.githubusercontent.com/29457193/29596240-3a956468-87f7-11e7-8fbd-6510c4ff59d0.PNG)
+![9](https://user-images.githubusercontent.com/29457193/29596239-3a9285f4-87f7-11e7-826b-2b5d595c917d.PNG)
+![10](https://user-images.githubusercontent.com/29457193/29596238-3a9256ec-87f7-11e7-84e7-d280d868eb75.PNG)
+![11](https://user-images.githubusercontent.com/29457193/29596241-3a97561a-87f7-11e7-83e5-266ea68f32c4.PNG)
+![12](https://user-images.githubusercontent.com/29457193/29596242-3aaad9e2-87f7-11e7-9a43-143582f84bb4.PNG)
+![13](https://user-images.githubusercontent.com/29457193/29596243-3ab2dfde-87f7-11e7-88ed-14b2f1007fec.PNG)
+![14](https://user-images.githubusercontent.com/29457193/29596244-3abba484-87f7-11e7-839d-5ed701a91457.PNG)
+![1](https://user-images.githubusercontent.com/29457193/29596246-3abff552-87f7-11e7-9295-bded5f9a4948.PNG)
+![2](https://user-images.githubusercontent.com/29457193/29596245-3abf507a-87f7-11e7-870c-315210b4b2c4.PNG)
+![3](https://user-images.githubusercontent.com/29457193/29596247-3ac36dfe-87f7-11e7-98e2-a858fe3426c3.PNG)
+![4](https://user-images.githubusercontent.com/29457193/29596248-3ad44232-87f7-11e7-95a2-51edf9621ffd.PNG)
+
