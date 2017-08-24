@@ -37,7 +37,7 @@ for 대신에 tf.while_loop() 을 이용하여 병렬 처리를 할 수 있다�
 7. "Prod"를 빌드하는 커널 함수 reduction_ops_prod.cc를 찾았다.
 ![77](https://user-images.githubusercontent.com/24222361/29652001-6f61297e-88de-11e7-88f3-f119ac725eb3.png)
 
-# 3. Issue number : #11590
+# 3. Issue number : #11519
 
 기존 tensorflow 소스 중 import_pb_to_tensorboard.py에서 74라인에 type에러가 발생하는 문제가 있습니다.
 
