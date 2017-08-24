@@ -39,3 +39,8 @@ https://github.com/tensorflow/tensorflow/issues/12403
 
 ### 오류 메시지가 발생하는 조건을 찾아 보았다.
 
+하지만 찾지 못하여 질문자에게 오류가 난 코드를 요청하였다.
+![image](https://user-images.githubusercontent.com/29457193/29656209-bd9eea4e-88ee-11e7-8487-a1737d2eb4c8.png)
+
+
+
