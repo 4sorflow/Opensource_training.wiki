@@ -1,4 +1,4 @@
-## issue : 
+## issue : 12403
 https://github.com/tensorflow/tensorflow/issues/12403
 
 ![image](https://user-images.githubusercontent.com/29457193/29651937-26f9f666-88de-11e7-8fdb-ed99c75e0d62.png)
