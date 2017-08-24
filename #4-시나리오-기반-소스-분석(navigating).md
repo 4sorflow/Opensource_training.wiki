@@ -6,7 +6,7 @@
 
 https://github.com/tensorflow/tensorflow/issues/11519
 
-# 해결방안
+# 진행 상황
 
 해당 문제에 대해 두가지 제안이 있습니다.
 
