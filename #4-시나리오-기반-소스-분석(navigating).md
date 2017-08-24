@@ -10,5 +10,7 @@ https://github.com/tensorflow/tensorflow/issues/11519
 
 2. model_dir를 model_path로 재설정
 
+![image](https://user-images.githubusercontent.com/29457193/29647586-d4cf96a2-88c4-11e7-9801-9ed19480ba24.png)
+
 https://github.com/tensorflow/tensorflow/pull/11520
 
