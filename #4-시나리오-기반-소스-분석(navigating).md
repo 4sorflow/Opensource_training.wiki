@@ -18,3 +18,43 @@ https://github.com/tensorflow/tensorflow/issues/11519
 
 https://github.com/tensorflow/tensorflow/pull/11520
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:+1: :+1: :+1: :+1:  :middle_finger: :+1: :+1: :+1: :+1: 
