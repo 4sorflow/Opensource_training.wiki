@@ -34,7 +34,8 @@ for 대신에 tf.while_loop() 을 이용하여 병렬 처리를 할 수 있다�
 ![55](https://user-images.githubusercontent.com/24222361/29647044-e570f99a-88c1-11e7-8974-7b54c1026a78.png)
 6. _op_def_lib.apply_op를 찾았다
 ![66](https://user-images.githubusercontent.com/24222361/29647045-e573cca6-88c1-11e7-8393-f409b45412ad.png)
-
+7. "Prod"를 빌드하는 커널 함수 reduction_ops_prod.cc를 찾았다.
+![77](https://user-images.githubusercontent.com/24222361/29652001-6f61297e-88de-11e7-88f3-f119ac725eb3.png)
 
 # 3. Issue number : #11590
 
